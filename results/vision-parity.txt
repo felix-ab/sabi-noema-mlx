@@ -1,0 +1,6 @@
+vision cosine min & mean 0.99997413 0.99999875
+.[transformers] Qwen3VL video processing does not apply the per-frame pixel cap the reference implementation (qwen-vl-utils) applies, so some videos cost far more tokens than they would there. In v5.22 the capped behavior will become the default and `cap_pixels_per_frame` will be removed. Pass `cap_pixels_per_frame=True` to adopt the reference behavior now, or `False` to keep the current behavior and silence this warning.
+mrope max abs 2.503395e-06
+mrope max abs 3.2186508e-06
+.
+2 passed in 6.32s

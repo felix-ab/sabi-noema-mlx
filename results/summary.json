@@ -1,0 +1,202 @@
+{
+  "tiers": [
+    {
+      "tier": "3bit",
+      "GiB": 11.827431708574295,
+      "bpw": 3.7757084242667807,
+      "short": 0.02036806009709835,
+      "tool": 0.002127912361174822,
+      "short_match": 131,
+      "tool_match": 384,
+      "correct": 19,
+      "lost": [
+        4,
+        10
+      ],
+      "gained": [
+        3
+      ],
+      "same": 19,
+      "math": true,
+      "language": true,
+      "direct": false,
+      "reasoning": true,
+      "tools": true,
+      "vision": 3,
+      "patch": true,
+      "tps": 16.505323628830705,
+      "peak": 13.368
+    },
+    {
+      "tier": "Agent",
+      "GiB": 13.214150458574295,
+      "bpw": 4.2183950358215085,
+      "short": 0.011681769974529743,
+      "tool": 0.0012535450514405966,
+      "short_match": 136,
+      "tool_match": 383,
+      "correct": 20,
+      "lost": [
+        10
+      ],
+      "gained": [
+        15
+      ],
+      "same": 22,
+      "math": true,
+      "language": true,
+      "direct": false,
+      "reasoning": true,
+      "tools": true,
+      "vision": 3,
+      "patch": true,
+      "tps": 16.441709100527156,
+      "peak": 14.769
+    },
+    {
+      "tier": "4bit",
+      "GiB": 14.171181708574295,
+      "bpw": 4.52391114802125,
+      "short": 0.007019230630248785,
+      "tool": 0.0010078963823616505,
+      "short_match": 136,
+      "tool_match": 383,
+      "correct": 20,
+      "lost": [
+        10
+      ],
+      "gained": [
+        15
+      ],
+      "same": 21,
+      "math": true,
+      "language": true,
+      "direct": true,
+      "reasoning": true,
+      "tools": true,
+      "vision": 3,
+      "patch": true,
+      "tps": 15.737509327739737,
+      "peak": 15.726
+    },
+    {
+      "tier": "5bit",
+      "GiB": 17.299233466386795,
+      "bpw": 5.522489001990431,
+      "short": 0.0018297062488272786,
+      "tool": 0.0002256940060760826,
+      "short_match": 134,
+      "tool_match": 383,
+      "correct": 21,
+      "lost": [],
+      "gained": [
+        2
+      ],
+      "same": 23,
+      "math": true,
+      "language": true,
+      "direct": true,
+      "reasoning": true,
+      "tools": true,
+      "vision": 3,
+      "patch": true,
+      "tps": 12.392374828658854,
+      "peak": 18.755
+    },
+    {
+      "tier": "6bit",
+      "GiB": 20.427285224199295,
+      "bpw": 6.521066855959613,
+      "short": 0.0005254959687590599,
+      "tool": 9.043484169524163e-05,
+      "short_match": 136,
+      "tool_match": 384,
+      "correct": 19,
+      "lost": [
+        10
+      ],
+      "gained": [],
+      "same": 23,
+      "math": true,
+      "language": true,
+      "direct": true,
+      "reasoning": true,
+      "tools": true,
+      "vision": 3,
+      "patch": true,
+      "tps": 9.759035830744304,
+      "peak": 21.835
+    },
+    {
+      "tier": "8bit",
+      "GiB": 26.683388739824295,
+      "bpw": 8.518222563897975,
+      "short": 0.0002124045859090984,
+      "tool": 2.6559928301139735e-05,
+      "short_match": 136,
+      "tool_match": 384,
+      "correct": 19,
+      "lost": [
+        10
+      ],
+      "gained": [],
+      "same": 23,
+      "math": true,
+      "language": true,
+      "direct": true,
+      "reasoning": true,
+      "tools": true,
+      "vision": 3,
+      "patch": true,
+      "tps": 9.055871215473,
+      "peak": 27.909
+    },
+    {
+      "tier": "Control",
+      "GiB": 13.214150458574295,
+      "bpw": 4.2183950358215085,
+      "short": 0.015825439244508743,
+      "tool": 0.0015414741355925798,
+      "short_match": 133,
+      "tool_match": 384
+    }
+  ],
+  "games": [
+    {
+      "tier": "4bit",
+      "kv": 16,
+      "tokens": 19347,
+      "calls": 14,
+      "tps": 14.890983061469198,
+      "peak": 17.518,
+      "passed": true
+    },
+    {
+      "tier": "5bit",
+      "kv": 16,
+      "tokens": 19347,
+      "calls": 14,
+      "tps": 11.929079192989498,
+      "peak": 20.506,
+      "passed": true
+    },
+    {
+      "tier": "Agent",
+      "kv": 16,
+      "tokens": 19347,
+      "calls": 14,
+      "tps": 15.56245772484419,
+      "peak": 16.561,
+      "passed": true
+    },
+    {
+      "tier": "Agent",
+      "kv": 8,
+      "tokens": 19347,
+      "calls": 14,
+      "tps": 14.938442070134197,
+      "peak": 15.833,
+      "passed": true
+    }
+  ]
+}

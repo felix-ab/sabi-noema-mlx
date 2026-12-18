@@ -1,0 +1,53 @@
+{
+  "collection": "https://huggingface.co/collections/VisualInference/sabi-noema-15-apple-silicon-mlx-6b25607b18ace0fdfd39400c",
+  "releases": [
+    {
+      "repo": "VisualInference/Sabi-Noema-1.5-MLX-5bit",
+      "sha": "f7cf15ad687c4c8ef26221fc0aeb8f3f4e597dac",
+      "url": "https://huggingface.co/VisualInference/Sabi-Noema-1.5-MLX-5bit",
+      "files": 31,
+      "bytes": 19536789085,
+      "public": true
+    },
+    {
+      "repo": "VisualInference/Sabi-Noema-1.5-MLX-Agent-Mixed",
+      "sha": "a240feb285378bd00968104427777d8fb80a73e6",
+      "url": "https://huggingface.co/VisualInference/Sabi-Noema-1.5-MLX-Agent-Mixed",
+      "files": 32,
+      "bytes": 15150508743,
+      "public": true
+    },
+    {
+      "repo": "VisualInference/Sabi-Noema-1.5-MLX-4bit",
+      "sha": "9f9b84bf7dc1eb767e6ba807f86e4723dfc8bab9",
+      "url": "https://huggingface.co/VisualInference/Sabi-Noema-1.5-MLX-4bit",
+      "files": 31,
+      "bytes": 16178068508,
+      "public": true
+    },
+    {
+      "repo": "VisualInference/Sabi-Noema-1.5-MLX-3bit-Mixed",
+      "sha": "c8a723b189d73c178bc58dd25d0afd202769b654",
+      "url": "https://huggingface.co/VisualInference/Sabi-Noema-1.5-MLX-3bit-Mixed",
+      "files": 31,
+      "bytes": 13661512066,
+      "public": true
+    },
+    {
+      "repo": "VisualInference/Sabi-Noema-1.5-MLX-6bit",
+      "sha": "3fd232e3fa9b93396838f9da3630b824207a29fe",
+      "url": "https://huggingface.co/VisualInference/Sabi-Noema-1.5-MLX-6bit",
+      "files": 31,
+      "bytes": 22895509413,
+      "public": true
+    },
+    {
+      "repo": "VisualInference/Sabi-Noema-1.5-MLX-8bit",
+      "sha": "914f2e3287f70017337cf29b711753f0a75fac16",
+      "url": "https://huggingface.co/VisualInference/Sabi-Noema-1.5-MLX-8bit",
+      "files": 31,
+      "bytes": 29612950144,
+      "public": true
+    }
+  ]
+}

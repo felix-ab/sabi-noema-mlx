@@ -1,0 +1,314 @@
+[
+  {
+    "group": "python",
+    "expected": "B",
+    "prediction": "B",
+    "correct": true,
+    "greedy": "B",
+    "scores": [
+      15.8125,
+      24.625,
+      15.5,
+      16.875
+    ]
+  },
+  {
+    "group": "python",
+    "expected": "D",
+    "prediction": "C",
+    "correct": false,
+    "greedy": "C",
+    "scores": [
+      20.0,
+      20.125,
+      20.375,
+      20.25
+    ]
+  },
+  {
+    "group": "python",
+    "expected": "B",
+    "prediction": "A",
+    "correct": false,
+    "greedy": "A",
+    "scores": [
+      20.375,
+      20.125,
+      17.375,
+      19.75
+    ]
+  },
+  {
+    "group": "python",
+    "expected": "B",
+    "prediction": "B",
+    "correct": true,
+    "greedy": "B",
+    "scores": [
+      19.25,
+      21.25,
+      18.5,
+      20.125
+    ]
+  },
+  {
+    "group": "software",
+    "expected": "D",
+    "prediction": "D",
+    "correct": true,
+    "greedy": "D",
+    "scores": [
+      15.25,
+      13.125,
+      12.5,
+      24.375
+    ]
+  },
+  {
+    "group": "software",
+    "expected": "B",
+    "prediction": "B",
+    "correct": true,
+    "greedy": "B",
+    "scores": [
+      13.75,
+      24.5,
+      13.0,
+      13.0
+    ]
+  },
+  {
+    "group": "software",
+    "expected": "B",
+    "prediction": "B",
+    "correct": true,
+    "greedy": "B",
+    "scores": [
+      13.3125,
+      24.75,
+      14.3125,
+      16.125
+    ]
+  },
+  {
+    "group": "software",
+    "expected": "C",
+    "prediction": "C",
+    "correct": true,
+    "greedy": "C",
+    "scores": [
+      14.125,
+      15.25,
+      25.75,
+      15.4375
+    ]
+  },
+  {
+    "group": "logic",
+    "expected": "C",
+    "prediction": "C",
+    "correct": true,
+    "greedy": "C",
+    "scores": [
+      15.9375,
+      15.375,
+      24.375,
+      17.625
+    ]
+  },
+  {
+    "group": "logic",
+    "expected": "A",
+    "prediction": "B",
+    "correct": false,
+    "greedy": "B",
+    "scores": [
+      20.125,
+      20.25,
+      20.0,
+      19.25
+    ]
+  },
+  {
+    "group": "logic",
+    "expected": "C",
+    "prediction": "C",
+    "correct": true,
+    "greedy": "C",
+    "scores": [
+      19.125,
+      20.75,
+      22.25,
+      19.5
+    ]
+  },
+  {
+    "group": "logic",
+    "expected": "A",
+    "prediction": "A",
+    "correct": true,
+    "greedy": "A",
+    "scores": [
+      23.875,
+      17.75,
+      16.875,
+      17.625
+    ]
+  },
+  {
+    "group": "math",
+    "expected": "D",
+    "prediction": "D",
+    "correct": true,
+    "greedy": "D",
+    "scores": [
+      18.0,
+      21.0,
+      19.625,
+      21.25
+    ]
+  },
+  {
+    "group": "math",
+    "expected": "B",
+    "prediction": "A",
+    "correct": false,
+    "greedy": "A",
+    "scores": [
+      21.0,
+      20.875,
+      20.0,
+      20.0
+    ]
+  },
+  {
+    "group": "math",
+    "expected": "C",
+    "prediction": "D",
+    "correct": false,
+    "greedy": "D",
+    "scores": [
+      18.0,
+      18.375,
+      19.875,
+      22.0
+    ]
+  },
+  {
+    "group": "math",
+    "expected": "C",
+    "prediction": "C",
+    "correct": true,
+    "greedy": "C",
+    "scores": [
+      21.5,
+      18.0,
+      21.75,
+      19.875
+    ]
+  },
+  {
+    "group": "language",
+    "expected": "A",
+    "prediction": "A",
+    "correct": true,
+    "greedy": "A",
+    "scores": [
+      24.75,
+      12.6875,
+      12.75,
+      12.4375
+    ]
+  },
+  {
+    "group": "language",
+    "expected": "D",
+    "prediction": "D",
+    "correct": true,
+    "greedy": "D",
+    "scores": [
+      12.1875,
+      12.1875,
+      12.25,
+      23.75
+    ]
+  },
+  {
+    "group": "language",
+    "expected": "A",
+    "prediction": "A",
+    "correct": true,
+    "greedy": "A",
+    "scores": [
+      24.125,
+      12.75,
+      12.75,
+      12.875
+    ]
+  },
+  {
+    "group": "language",
+    "expected": "A",
+    "prediction": "A",
+    "correct": true,
+    "greedy": "A",
+    "scores": [
+      24.75,
+      12.375,
+      13.0625,
+      14.0
+    ]
+  },
+  {
+    "group": "workflow",
+    "expected": "D",
+    "prediction": "D",
+    "correct": true,
+    "greedy": "D",
+    "scores": [
+      13.3125,
+      13.0,
+      14.625,
+      24.375
+    ]
+  },
+  {
+    "group": "workflow",
+    "expected": "A",
+    "prediction": "A",
+    "correct": true,
+    "greedy": "A",
+    "scores": [
+      23.875,
+      13.0625,
+      13.375,
+      14.5
+    ]
+  },
+  {
+    "group": "workflow",
+    "expected": "D",
+    "prediction": "D",
+    "correct": true,
+    "greedy": "D",
+    "scores": [
+      14.6875,
+      13.5,
+      13.8125,
+      24.5
+    ]
+  },
+  {
+    "group": "workflow",
+    "expected": "C",
+    "prediction": "C",
+    "correct": true,
+    "greedy": "C",
+    "scores": [
+      13.5,
+      13.5,
+      25.0,
+      14.0625
+    ]
+  }
+]

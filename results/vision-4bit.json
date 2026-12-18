@@ -1,0 +1,20 @@
+[
+  {
+    "task": "image",
+    "expected": "blue",
+    "answer": "Blue",
+    "passed": true
+  },
+  {
+    "task": "pair",
+    "expected": "red blue",
+    "answer": "Red, Blue",
+    "passed": true
+  },
+  {
+    "task": "video",
+    "expected": "blue red",
+    "answer": "blue red",
+    "passed": true
+  }
+]

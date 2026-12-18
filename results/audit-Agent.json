@@ -1,0 +1,33 @@
+{
+  "revision": "5124b31c9d04218c82623a0bd963a4db5e16ef99",
+  "bytes": 14188586016,
+  "parameters": 26908027144,
+  "bits": {
+    "4": 274,
+    "3": 96,
+    "6": 32
+  },
+  "sha256": {
+    "LICENSE": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+    "NOTICE": "18a27eaf2d43cc7f3c6fe1a4b43f3c1cf5595736a1a27c5c069aa3dba528ec11",
+    "chat_template.jinja": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+    "config.json": "3e4ff4d3824c6786a02a2afe84424931d6c93c33cb4b331ff4d462023e20c9c6",
+    "generation_config.json": "2a0a08ac45ef5b66ee0b69368ffaa7ddcf332a42d6618fca4ce6d74809888bd6",
+    "model-00001-of-00012.safetensors": "3ac29f6658e6f59cc13374f32a29514939835e0ccb7f0c5dd4e3136ae92900f1",
+    "model-00002-of-00012.safetensors": "e8ad443469a156eef19e8ea85f92b0467c7f3328abdeeff99117d99ac600825b",
+    "model-00003-of-00012.safetensors": "c9c3fc2ae57fe25ccec2667676cf32a1683e9e2f051402208db2a1495c1cff8f",
+    "model-00004-of-00012.safetensors": "085395ecdfe7569506b0be43f369cb47395aed31657fea281f092df307822b9c",
+    "model-00005-of-00012.safetensors": "cdc59af49ab90f76dece3877e95e15c8f0be58ce08aa09f7e834d267bebfe025",
+    "model-00006-of-00012.safetensors": "44090bd4eadfe2d1a2a62992b4d7ec055423bfc65e14afd1893718bc39acbb0e",
+    "model-00007-of-00012.safetensors": "8a2ba1c5a1e8847dc3a6db27e49b42f9d37a514295a1158c421cefacb19170e1",
+    "model-00008-of-00012.safetensors": "72b8b15ef8aab0ed7102bae6ff33e2885f0bc769a47190ac60cd0ba901c5dddb",
+    "model-00009-of-00012.safetensors": "b2dd3d38d96f442b7ac931d397658ea4bf437cd85e93d638c39fcd5353278c92",
+    "model-00010-of-00012.safetensors": "d0b8417041f987e5f0ba238e78235ae1b4ed0b4a4bc93904be6b8beb6caa0161",
+    "model-00011-of-00012.safetensors": "859d882f4430a3bc31b3f1fe86a2b50bbed8ba5a23437fa88ab62df927b30a16",
+    "model-00012-of-00012.safetensors": "7630685cf58e98d3b52262418c54106fd098ff53352492e3c80e942903c504d9",
+    "model.safetensors.index.json": "cdde34809ada8865c6eb95195e4d84651b7a66a32cc60e43802403cba63e9f23",
+    "noema.py": "85c60a981a87d7a3723a0447b30d7ba43f7f9b93c4b999ee55a3f1ca21388355",
+    "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+    "tokenizer_config.json": "7b17730d62b5dc60bd389fc0a9c356ded0c355c1bc78faecaa5e6cbc7cead9eb"
+  }
+}

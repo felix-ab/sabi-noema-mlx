@@ -1,0 +1,79 @@
+{
+  "tier": "8bit",
+  "device": "Apple M5 Max",
+  "passed": true,
+  "steps": [
+    {
+      "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/backoff.py\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 513,
+      "tokens": 27,
+      "prefill_s": 16.178,
+      "decode_tps": 9.219,
+      "stop": 248046,
+      "peak_gib": 27.909
+    },
+    {
+      "output": "<tool_call>\n<function=replace_once>\n<parameter=path>\nlib/backoff.py\n</parameter>\n<parameter=old>\n    return max(2 ** attempt, cap)\n</parameter>\n<parameter=new>\n    return min(2 ** attempt, cap)\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 71,
+      "tokens": 69,
+      "prefill_s": 0.41,
+      "decode_tps": 9.019,
+      "stop": 248046,
+      "peak_gib": 27.909
+    },
+    {
+      "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/test_api.py::test_backoff\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 20,
+      "tokens": 32,
+      "prefill_s": 0.178,
+      "decode_tps": 9.027,
+      "stop": 248046,
+      "peak_gib": 27.909
+    },
+    {
+      "output": "Fixed `max` \u2192 `min` in `lib/backoff.py`; test `tests/test_api.py::test_backoff` passed (1 passed).",
+      "input_tokens": 20,
+      "tokens": 31,
+      "prefill_s": 0.179,
+      "decode_tps": 9.047,
+      "stop": 248046,
+      "peak_gib": 27.909
+    },
+    {
+      "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/valid.py\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 82,
+      "tokens": 27,
+      "prefill_s": 0.376,
+      "decode_tps": 8.994,
+      "stop": 248046,
+      "peak_gib": 27.909
+    },
+    {
+      "output": "<tool_call>\n<function=replace_once>\n<parameter=path>\nlib/valid.py\n</parameter>\n<parameter=old>\n    return 200 <= code <= 300\n</parameter>\n<parameter=new>\n    return 200 <= code < 300\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 46,
+      "tokens": 75,
+      "prefill_s": 0.195,
+      "decode_tps": 9.065,
+      "stop": 248046,
+      "peak_gib": 27.909
+    },
+    {
+      "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/test_api.py::test_valid\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 20,
+      "tokens": 31,
+      "prefill_s": 0.176,
+      "decode_tps": 9.071,
+      "stop": 248046,
+      "peak_gib": 27.909
+    },
+    {
+      "output": "Fixed `<= 300` \u2192 `< 300` in `lib/valid.py`; test `tests/test_api.py::test_valid` passed (1 passed). Ticket: PINE-408.",
+      "input_tokens": 20,
+      "tokens": 46,
+      "prefill_s": 0.173,
+      "decode_tps": 9.055,
+      "stop": 248046,
+      "peak_gib": 27.909
+    }
+  ]
+}

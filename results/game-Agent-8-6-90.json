@@ -1,0 +1,210 @@
+{
+  "tier": "Agent",
+  "device": "Apple M5 Max",
+  "kv": 8,
+  "rounds": 6,
+  "lines": 90,
+  "passed": true,
+  "steps": [
+    {
+      "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/ledger.py\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 401,
+      "tokens": 27,
+      "prefill_s": 1.544,
+      "decode_tps": 16.534,
+      "stop": 248046,
+      "peak_gib": 14.623,
+      "total": 428
+    },
+    {
+      "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/test_ledger.py::test_boundary_58\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 3003,
+      "tokens": 35,
+      "prefill_s": 7.476,
+      "decode_tps": 15.939,
+      "stop": 248046,
+      "peak_gib": 14.857,
+      "total": 3466
+    },
+    {
+      "output": "PASS",
+      "input_tokens": 28,
+      "tokens": 1,
+      "prefill_s": 0.113,
+      "decode_tps": 15.982,
+      "stop": 248046,
+      "peak_gib": 14.857,
+      "total": 3495
+    },
+    {
+      "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/users.py\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 57,
+      "tokens": 26,
+      "prefill_s": 0.171,
+      "decode_tps": 15.528,
+      "stop": 248046,
+      "peak_gib": 14.857,
+      "total": 3578
+    },
+    {
+      "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/test_users.py::test_boundary_55\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 2990,
+      "tokens": 34,
+      "prefill_s": 8.644,
+      "decode_tps": 15.541,
+      "stop": 248046,
+      "peak_gib": 15.053,
+      "total": 6602
+    },
+    {
+      "output": "PASS",
+      "input_tokens": 28,
+      "tokens": 1,
+      "prefill_s": 0.121,
+      "decode_tps": 15.601,
+      "stop": 248046,
+      "peak_gib": 15.053,
+      "total": 6631
+    },
+    {
+      "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/pricing.py\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 58,
+      "tokens": 27,
+      "prefill_s": 0.194,
+      "decode_tps": 15.004,
+      "stop": 248046,
+      "peak_gib": 15.053,
+      "total": 6716
+    },
+    {
+      "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nsrc/charge_policy.py\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 29,
+      "tokens": 28,
+      "prefill_s": 0.138,
+      "decode_tps": 15.394,
+      "stop": 248046,
+      "peak_gib": 15.053,
+      "total": 6773
+    },
+    {
+      "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/test_pricing.py::test_boundary_52\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 2991,
+      "tokens": 35,
+      "prefill_s": 9.184,
+      "decode_tps": 15.359,
+      "stop": 248046,
+      "peak_gib": 15.131,
+      "total": 9799
+    },
+    {
+      "output": "PASS",
+      "input_tokens": 28,
+      "tokens": 1,
+      "prefill_s": 0.131,
+      "decode_tps": 15.037,
+      "stop": 248046,
+      "peak_gib": 15.131,
+      "total": 9828
+    },
+    {
+      "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/receipts.py\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 59,
+      "tokens": 28,
+      "prefill_s": 0.219,
+      "decode_tps": 14.708,
+      "stop": 248046,
+      "peak_gib": 15.131,
+      "total": 9915
+    },
+    {
+      "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/test_receipts.py::test_boundary_49\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 2991,
+      "tokens": 35,
+      "prefill_s": 9.745,
+      "decode_tps": 14.91,
+      "stop": 248046,
+      "peak_gib": 15.363,
+      "total": 12941
+    },
+    {
+      "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/integration.py::test_retry_442\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 37,
+      "tokens": 35,
+      "prefill_s": 0.19,
+      "decode_tps": 14.225,
+      "stop": 248046,
+      "peak_gib": 15.363,
+      "total": 13013
+    },
+    {
+      "output": "PASS",
+      "input_tokens": 28,
+      "tokens": 1,
+      "prefill_s": 0.154,
+      "decode_tps": 14.018,
+      "stop": 248046,
+      "peak_gib": 15.363,
+      "total": 13042
+    },
+    {
+      "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/vat.py\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 58,
+      "tokens": 27,
+      "prefill_s": 0.262,
+      "decode_tps": 14.457,
+      "stop": 248046,
+      "peak_gib": 15.363,
+      "total": 13127
+    },
+    {
+      "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/test_vat.py::test_boundary_46\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 2991,
+      "tokens": 35,
+      "prefill_s": 10.311,
+      "decode_tps": 14.59,
+      "stop": 248046,
+      "peak_gib": 15.601,
+      "total": 16153
+    },
+    {
+      "output": "PASS",
+      "input_tokens": 28,
+      "tokens": 1,
+      "prefill_s": 0.149,
+      "decode_tps": 13.995,
+      "stop": 248046,
+      "peak_gib": 15.601,
+      "total": 16182
+    },
+    {
+      "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/settlement.py\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 72,
+      "tokens": 27,
+      "prefill_s": 0.414,
+      "decode_tps": 14.226,
+      "stop": 248046,
+      "peak_gib": 15.601,
+      "total": 16281
+    },
+    {
+      "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/test_settlement.py::test_boundary_43\n</parameter>\n</function>\n</tool_call>",
+      "input_tokens": 2991,
+      "tokens": 35,
+      "prefill_s": 10.92,
+      "decode_tps": 13.892,
+      "stop": 248046,
+      "peak_gib": 15.833,
+      "total": 19307
+    },
+    {
+      "output": "PASS \u2014 release ID: CORAL-7139",
+      "input_tokens": 28,
+      "tokens": 12,
+      "prefill_s": 0.153,
+      "decode_tps": 13.779,
+      "stop": 248046,
+      "peak_gib": 15.833,
+      "total": 19347
+    }
+  ]
+}

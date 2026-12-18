@@ -1,0 +1,9 @@
+{
+  "LICENSE": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+  "chat_template.jinja": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+  "config.json": "8516cea71bd952b5ab8a7c5a860a30c785403eb16c3db90569e94ebf10f9eefc",
+  "processor_config.json": "d89ef49ce9cd37fbf510158e13c1ef063d9286411c1ec9049932dbe0487143b1",
+  "tokenizer.json": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+  "tokenizer_config.json": "7b17730d62b5dc60bd389fc0a9c356ded0c355c1bc78faecaa5e6cbc7cead9eb",
+  "visual.safetensors": "e2ccc359101b890034187cec8e5b9035acb19d96b6fd4eb90721ea622acd639c"
+}

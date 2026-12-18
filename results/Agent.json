@@ -1,0 +1,80 @@
+{
+  "math": {
+    "output": "65",
+    "input_tokens": 40,
+    "tokens": 2,
+    "prefill_s": 0.978,
+    "decode_tps": 16.398,
+    "stop": 248046,
+    "peak_gib": 13.744
+  },
+  "math_correct": true,
+  "code": {
+    "output": "[{\"start\":1,\"end\":5},{\"start\":6,\"end\":10},{\"start\":12,\"end\":13}]",
+    "input_tokens": 63,
+    "tokens": 29,
+    "prefill_s": 0.144,
+    "decode_tps": 17.037,
+    "stop": 248046,
+    "peak_gib": 13.87
+  },
+  "reasoning": {
+    "output": "[[1,5],[6,10],[12,13]]",
+    "input_tokens": 76,
+    "tokens": 215,
+    "prefill_s": 0.218,
+    "decode_tps": 16.933,
+    "stop": 248046,
+    "peak_gib": 13.88
+  },
+  "reasoning_correct": true,
+  "direct_merge_correct": false,
+  "translate": {
+    "output": "Buenos d\u00edas\n\u65e9\u4e0a\u597d",
+    "input_tokens": 34,
+    "tokens": 6,
+    "prefill_s": 0.121,
+    "decode_tps": 16.855,
+    "stop": 248046,
+    "peak_gib": 13.88
+  },
+  "translation_correct": true,
+  "tool0": {
+    "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nsrc/policy.py\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 376,
+    "tokens": 27,
+    "prefill_s": 0.809,
+    "decode_tps": 16.624,
+    "stop": 248046,
+    "peak_gib": 14.213
+  },
+  "tool1": {
+    "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/limits.py\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 25,
+    "tokens": 27,
+    "prefill_s": 0.105,
+    "decode_tps": 16.814,
+    "stop": 248046,
+    "peak_gib": 14.213
+  },
+  "tool2": {
+    "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/check.py::test_limit\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 28,
+    "tokens": 30,
+    "prefill_s": 0.106,
+    "decode_tps": 16.608,
+    "stop": 248046,
+    "peak_gib": 14.213
+  },
+  "final": {
+    "output": "Passed.",
+    "input_tokens": 26,
+    "tokens": 2,
+    "prefill_s": 0.108,
+    "decode_tps": 16.106,
+    "stop": 248046,
+    "peak_gib": 14.213
+  },
+  "machine": "Apple M5 Max",
+  "context_tokens": 541
+}

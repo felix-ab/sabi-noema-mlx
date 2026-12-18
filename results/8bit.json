@@ -1,0 +1,80 @@
+{
+  "math": {
+    "output": "65",
+    "input_tokens": 40,
+    "tokens": 2,
+    "prefill_s": 13.951,
+    "decode_tps": 2.427,
+    "stop": 248046,
+    "peak_gib": 27.133
+  },
+  "math_correct": true,
+  "code": {
+    "output": "[[1,5],[6,10],[12,13]]",
+    "input_tokens": 63,
+    "tokens": 16,
+    "prefill_s": 0.191,
+    "decode_tps": 9.108,
+    "stop": 248046,
+    "peak_gib": 27.256
+  },
+  "reasoning": {
+    "output": "[[1,5],[6,10],[12,13]]",
+    "input_tokens": 76,
+    "tokens": 244,
+    "prefill_s": 0.398,
+    "decode_tps": 8.886,
+    "stop": 248046,
+    "peak_gib": 27.279
+  },
+  "reasoning_correct": true,
+  "direct_merge_correct": true,
+  "translate": {
+    "output": "Buenos d\u00edas\n\u65e9\u4e0a\u597d",
+    "input_tokens": 34,
+    "tokens": 6,
+    "prefill_s": 0.216,
+    "decode_tps": 8.588,
+    "stop": 248046,
+    "peak_gib": 27.279
+  },
+  "translation_correct": true,
+  "tool0": {
+    "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nsrc/policy.py\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 376,
+    "tokens": 27,
+    "prefill_s": 1.558,
+    "decode_tps": 9.186,
+    "stop": 248046,
+    "peak_gib": 27.6
+  },
+  "tool1": {
+    "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/limits.py\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 25,
+    "tokens": 27,
+    "prefill_s": 0.18,
+    "decode_tps": 8.71,
+    "stop": 248046,
+    "peak_gib": 27.6
+  },
+  "tool2": {
+    "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/check.py::test_limit\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 28,
+    "tokens": 30,
+    "prefill_s": 0.192,
+    "decode_tps": 8.97,
+    "stop": 248046,
+    "peak_gib": 27.6
+  },
+  "final": {
+    "output": "Passed.",
+    "input_tokens": 26,
+    "tokens": 2,
+    "prefill_s": 0.19,
+    "decode_tps": 8.789,
+    "stop": 248046,
+    "peak_gib": 27.6
+  },
+  "machine": "Apple M5 Max",
+  "context_tokens": 541
+}

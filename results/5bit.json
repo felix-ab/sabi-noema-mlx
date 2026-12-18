@@ -1,0 +1,80 @@
+{
+  "math": {
+    "output": "65",
+    "input_tokens": 40,
+    "tokens": 2,
+    "prefill_s": 2.075,
+    "decode_tps": 5.617,
+    "stop": 248046,
+    "peak_gib": 17.786
+  },
+  "math_correct": true,
+  "code": {
+    "output": "[[1,5],[6,10],[12,13]]",
+    "input_tokens": 63,
+    "tokens": 16,
+    "prefill_s": 0.154,
+    "decode_tps": 13.766,
+    "stop": 248046,
+    "peak_gib": 17.935
+  },
+  "reasoning": {
+    "output": "[[1,5],[6,10],[12,13]]",
+    "input_tokens": 76,
+    "tokens": 217,
+    "prefill_s": 0.23,
+    "decode_tps": 12.758,
+    "stop": 248046,
+    "peak_gib": 17.956
+  },
+  "reasoning_correct": true,
+  "direct_merge_correct": true,
+  "translate": {
+    "output": "Buenos d\u00edas\n\u65e9\u4e0a\u597d",
+    "input_tokens": 34,
+    "tokens": 6,
+    "prefill_s": 0.205,
+    "decode_tps": 12.409,
+    "stop": 248046,
+    "peak_gib": 17.956
+  },
+  "translation_correct": true,
+  "tool0": {
+    "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nsrc/policy.py\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 376,
+    "tokens": 27,
+    "prefill_s": 1.365,
+    "decode_tps": 12.849,
+    "stop": 248046,
+    "peak_gib": 18.249
+  },
+  "tool1": {
+    "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/limits.py\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 25,
+    "tokens": 27,
+    "prefill_s": 0.151,
+    "decode_tps": 12.478,
+    "stop": 248046,
+    "peak_gib": 18.249
+  },
+  "tool2": {
+    "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/check.py::test_limit\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 28,
+    "tokens": 30,
+    "prefill_s": 0.179,
+    "decode_tps": 12.445,
+    "stop": 248046,
+    "peak_gib": 18.249
+  },
+  "final": {
+    "output": "Passed.",
+    "input_tokens": 26,
+    "tokens": 2,
+    "prefill_s": 0.171,
+    "decode_tps": 12.463,
+    "stop": 248046,
+    "peak_gib": 18.249
+  },
+  "machine": "Apple M5 Max",
+  "context_tokens": 541
+}

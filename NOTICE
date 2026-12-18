@@ -1,0 +1,4 @@
+Sabi-Noema 1.5 MLX port and evaluation by VisualInference.
+Sabi-Noema 1.5 by Aryan Seth, Siddhant Kharbanda and Atmadeep Banerjee, based on Qwen3.8-27B.
+https://huggingface.co/sabicap/sabi-noema-1.5/tree/5124b31c9d04218c82623a0bd963a4db5e16ef99
+This adaptation implements the LoopRes router and two-pass decoder in MLX, converts the upstream weights and evaluates quantized variants.

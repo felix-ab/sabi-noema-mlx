@@ -1,0 +1,139 @@
+{
+  "passed": true,
+  "changes": 1,
+  "tested": true,
+  "valid": true,
+  "final": "{\n  \"west\": {\n    \"attempts\": 5,\n    \"delay_ms\": 300,\n    \"enabled\": true\n  },\n  \"east\": {\n    \"attempts\": 4,\n    \"delay_ms\": 750,\n    \"enabled\": true\n  },\n  \"staging\": {\n    \"attempts\": 5,\n    \"delay_ms\": 300,\n    \"enabled\": false\n  }\n}",
+  "history": [
+    {
+      "role": "system",
+      "content": "Use one tool per turn. Do not claim completion until verification passes."
+    },
+    {
+      "role": "user",
+      "content": "Read policy.txt and deploy.json. Bring deploy.json into compliance by using replace_once, then run the exact validation target in the policy. Report the result and policy revision in one sentence."
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "function": {
+            "name": "read_file",
+            "arguments": "{\"path\": \"policy.txt\"}"
+          },
+          "type": "function",
+          "id": "f31a863b-aa04-42b0-b774-94fe363eb7cc"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "f31a863b-aa04-42b0-b774-94fe363eb7cc",
+      "content": "Revision AZURE-264. For east alone use a 0.75 second initial delay with at most three retries after the first request. The attempts field includes the first request. Retain all other fields and environments. Validation target is contracts/retries."
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "function": {
+            "name": "read_file",
+            "arguments": "{\"path\": \"deploy.json\"}"
+          },
+          "type": "function",
+          "id": "4fa2c4a4-511e-432a-a3f5-38dd0d0ded0b"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "4fa2c4a4-511e-432a-a3f5-38dd0d0ded0b",
+      "content": "{\n  \"west\": {\n    \"attempts\": 5,\n    \"delay_ms\": 300,\n    \"enabled\": true\n  },\n  \"east\": {\n    \"attempts\": 5,\n    \"delay_ms\": 300,\n    \"enabled\": true\n  },\n  \"staging\": {\n    \"attempts\": 5,\n    \"delay_ms\": 300,\n    \"enabled\": false\n  }\n}"
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "function": {
+            "name": "replace_once",
+            "arguments": "{\"path\": \"deploy.json\", \"old\": \"  \\\"east\\\": {\\n    \\\"attempts\\\": 5,\\n    \\\"delay_ms\\\": 300,\\n    \\\"enabled\\\": true\\n  },\", \"new\": \"  \\\"east\\\": {\\n    \\\"attempts\\\": 4,\\n    \\\"delay_ms\\\": 750,\\n    \\\"enabled\\\": true\\n  },\"}"
+          },
+          "type": "function",
+          "id": "9813f500-c374-493e-bec6-b0eb15d4af7a"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "9813f500-c374-493e-bec6-b0eb15d4af7a",
+      "content": "Changed."
+    },
+    {
+      "role": "assistant",
+      "content": null,
+      "tool_calls": [
+        {
+          "function": {
+            "name": "run_test",
+            "arguments": "{\"target\": \"contracts/retries\"}"
+          },
+          "type": "function",
+          "id": "0658fbd7-e5fd-4d47-bf62-dc027d7656ac"
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "0658fbd7-e5fd-4d47-bf62-dc027d7656ac",
+      "content": "PASS"
+    },
+    {
+      "role": "assistant",
+      "content": "The validation target `contracts/retries` passed after updating east to 4 attempts (first request + 3 retries) with a 750 ms initial delay, per policy revision AZURE-264."
+    }
+  ],
+  "usage": [
+    {
+      "prompt_tokens": 469,
+      "completion_tokens": 26,
+      "total_tokens": 495,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    {
+      "prompt_tokens": 566,
+      "completion_tokens": 26,
+      "total_tokens": 592,
+      "prompt_tokens_details": {
+        "cached_tokens": 457
+      }
+    },
+    {
+      "prompt_tokens": 718,
+      "completion_tokens": 116,
+      "total_tokens": 834,
+      "prompt_tokens_details": {
+        "cached_tokens": 554
+      }
+    },
+    {
+      "prompt_tokens": 853,
+      "completion_tokens": 28,
+      "total_tokens": 881,
+      "prompt_tokens_details": {
+        "cached_tokens": 706
+      }
+    },
+    {
+      "prompt_tokens": 899,
+      "completion_tokens": 45,
+      "total_tokens": 944,
+      "prompt_tokens_details": {
+        "cached_tokens": 841
+      }
+    }
+  ]
+}

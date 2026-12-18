@@ -1,0 +1,80 @@
+{
+  "math": {
+    "output": "65",
+    "input_tokens": 40,
+    "tokens": 2,
+    "prefill_s": 2.45,
+    "decode_tps": 2.781,
+    "stop": 248046,
+    "peak_gib": 20.902
+  },
+  "math_correct": true,
+  "code": {
+    "output": "[[1,5],[6,10],[12,13]]",
+    "input_tokens": 63,
+    "tokens": 16,
+    "prefill_s": 0.163,
+    "decode_tps": 11.592,
+    "stop": 248046,
+    "peak_gib": 21.032
+  },
+  "reasoning": {
+    "output": "[[1,5],[6,10],[12,13]]",
+    "input_tokens": 76,
+    "tokens": 217,
+    "prefill_s": 0.231,
+    "decode_tps": 9.832,
+    "stop": 248046,
+    "peak_gib": 21.055
+  },
+  "reasoning_correct": true,
+  "direct_merge_correct": true,
+  "translate": {
+    "output": "Buenos d\u00edas\n\u65e9\u4e0a\u597d",
+    "input_tokens": 34,
+    "tokens": 6,
+    "prefill_s": 0.287,
+    "decode_tps": 10.025,
+    "stop": 248046,
+    "peak_gib": 21.055
+  },
+  "translation_correct": true,
+  "tool0": {
+    "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nsrc/policy.py\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 376,
+    "tokens": 27,
+    "prefill_s": 1.592,
+    "decode_tps": 10.641,
+    "stop": 248046,
+    "peak_gib": 21.363
+  },
+  "tool1": {
+    "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/limits.py\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 25,
+    "tokens": 27,
+    "prefill_s": 0.24,
+    "decode_tps": 9.619,
+    "stop": 248046,
+    "peak_gib": 21.363
+  },
+  "tool2": {
+    "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/check.py::test_limit\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 28,
+    "tokens": 30,
+    "prefill_s": 0.248,
+    "decode_tps": 9.833,
+    "stop": 248046,
+    "peak_gib": 21.363
+  },
+  "final": {
+    "output": "Passed.",
+    "input_tokens": 26,
+    "tokens": 2,
+    "prefill_s": 0.248,
+    "decode_tps": 9.735,
+    "stop": 248046,
+    "peak_gib": 21.363
+  },
+  "machine": "Apple M5 Max",
+  "context_tokens": 541
+}

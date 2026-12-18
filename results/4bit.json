@@ -1,0 +1,80 @@
+{
+  "math": {
+    "output": "65",
+    "input_tokens": 40,
+    "tokens": 2,
+    "prefill_s": 1.169,
+    "decode_tps": 14.374,
+    "stop": 248046,
+    "peak_gib": 14.701
+  },
+  "math_correct": true,
+  "code": {
+    "output": "[[1,5],[6,10],[12,13]]",
+    "input_tokens": 63,
+    "tokens": 16,
+    "prefill_s": 0.143,
+    "decode_tps": 16.31,
+    "stop": 248046,
+    "peak_gib": 14.814
+  },
+  "reasoning": {
+    "output": "[[1,5],[6,10],[12,13]]",
+    "input_tokens": 76,
+    "tokens": 250,
+    "prefill_s": 0.216,
+    "decode_tps": 16.221,
+    "stop": 248046,
+    "peak_gib": 14.834
+  },
+  "reasoning_correct": true,
+  "direct_merge_correct": true,
+  "translate": {
+    "output": "Buenos d\u00edas\n\u65e9\u4e0a\u597d",
+    "input_tokens": 34,
+    "tokens": 6,
+    "prefill_s": 0.119,
+    "decode_tps": 16.28,
+    "stop": 248046,
+    "peak_gib": 14.834
+  },
+  "translation_correct": true,
+  "tool0": {
+    "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nsrc/policy.py\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 376,
+    "tokens": 27,
+    "prefill_s": 1.006,
+    "decode_tps": 16.115,
+    "stop": 248046,
+    "peak_gib": 15.165
+  },
+  "tool1": {
+    "output": "<tool_call>\n<function=read_file>\n<parameter=path>\nlib/limits.py\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 25,
+    "tokens": 27,
+    "prefill_s": 0.104,
+    "decode_tps": 16.15,
+    "stop": 248046,
+    "peak_gib": 15.165
+  },
+  "tool2": {
+    "output": "<tool_call>\n<function=run_test>\n<parameter=target>\ntests/check.py::test_limit\n</parameter>\n</function>\n</tool_call>",
+    "input_tokens": 28,
+    "tokens": 30,
+    "prefill_s": 0.107,
+    "decode_tps": 16.182,
+    "stop": 248046,
+    "peak_gib": 15.165
+  },
+  "final": {
+    "output": "Passed.",
+    "input_tokens": 26,
+    "tokens": 2,
+    "prefill_s": 0.118,
+    "decode_tps": 15.435,
+    "stop": 248046,
+    "peak_gib": 15.165
+  },
+  "machine": "Apple M5 Max",
+  "context_tokens": 541
+}
